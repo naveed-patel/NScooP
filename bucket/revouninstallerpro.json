@@ -1,0 +1,31 @@
+{
+    "version": "5.5.4",
+    "description": "Software uninstaller with support for additional cleanup of registries/files",
+    "homepage": "https://www.revouninstaller.com/products/revo-uninstaller-pro/",
+    "license": "Shareware",
+    "url": "https://www.revouninstallerpro.com/download/revouninproport.zip",
+    "hash": "dca19acbbdb17e7db436cc817fa15b596fe519434268518663b18e592a09a04b",
+    "extract_dir": "RevoUninstallerPro_Portable",
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\settings.ini\")) {",
+        "    Set-Content \"$dir\\settings.ini\" \"`r`n[General\\]`r`nAU on startup=0\" -Encoding ascii -NoNewline | Out-Null",
+        "}"
+    ],
+    "shortcuts": [
+        [
+            "RevoUPPort.exe",
+            "Revo Uninstaller Pro"
+        ]
+    ],
+    "persist": [
+        "Data",
+        "ctrlbars.dat",
+        "winapp_report.dat",
+        "license.dat",
+        "settings.ini"
+    ],
+    "checkver": "Version:\\s+([\\d.]+)",
+    "autoupdate": {
+        "url": "https://www.revouninstallerpro.com/download/revouninproport.zip"
+    }
+}
