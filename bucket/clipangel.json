@@ -1,10 +1,10 @@
 {
-    "version": "2.23",
+    "version": "2.24",
     "description": "Clipboard history capture and paste tool",
     "homepage": "https://sourceforge.net/projects/clip-angel/",
     "license": "GPL",
-    "url": "https://downloads.sourceforge.net/project/clip-angel/ClipAngel%202.23.zip",
-    "hash": "sha1:fef8d994de36270df3055d787d8f88777ce9277a",
+    "url": "https://downloads.sourceforge.net/project/clip-angel/ClipAngel%202.24.zip",
+    "hash": "sha1:e0518421f397427253469abbca97f385178f89ec",
     "bin": [
         [
             "ClipAngel.exe",
